@@ -7,6 +7,12 @@ description: Use when reviewing implementation work in a repository that tracks 
 
 Read the plan’s durable state to determine which checks apply to the implementation attempt and its result record. Use the normal review workflow for general code-review methodology.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| レビュー | 実装計画に対する実装結果をレビューする |
+
 ## Review according to plan state
 
 Read the current durable plan state from the selected plan's authoritative plan-local record before judging the implementation outcome.

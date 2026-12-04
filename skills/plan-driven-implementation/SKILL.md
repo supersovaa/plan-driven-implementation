@@ -7,6 +7,12 @@ description: Use when executing an implementation plan in a plan-driven workflow
 
 Begin implementation only when one plan has been explicitly selected and is ready for execution. Use its boundary when deciding which changes to make and when to stop for replanning.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | 選択した実装計画を実行する |
+
 ## Read the implementation contract
 
 Before changing implementation code, read the selected `plan.md`, its plan-local `index.md` (or equivalent authoritative state record), relevant shared indexes for dependencies and concurrency constraints, referenced requirement and design canon, and relevant repository-level implementation rules.
