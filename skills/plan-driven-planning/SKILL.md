@@ -7,6 +7,12 @@ description: Use when creating, revising, replacing, or assessing implementation
 
 Use the settled requirements and design as inputs when creating or evaluating a plan. Apply the relevant planning rules to its boundaries, dependencies, and validation obligations.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 計画 | 永続化する実装計画を作成・改訂する |
+
 ## Preserve settled design provenance
 
 Project settled requirements and design into implementation work.
