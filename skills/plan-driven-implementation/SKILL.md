@@ -15,9 +15,13 @@ Begin implementation only when one plan has been explicitly selected and is read
 
 ## Read the implementation contract
 
-Before changing implementation code, read the selected `plan.md`, its plan-local `index.md` (or equivalent authoritative state record), relevant shared indexes for dependencies and concurrency constraints, referenced requirement and design canon, and relevant repository-level implementation rules.
+Before changing implementation code, read the selected `plan.md`, its plan-local `index.md` (or equivalent authoritative state record), relevant shared indexes for dependencies and concurrency constraints, the sections of the requirements and design canon governing the affected behavior (following references to applicable constraints), and relevant repository-level implementation rules.
 Treat the current plan and current canon as authoritative for this attempt.
 Keep the selected plan as the sole implementation boundary for the attempt.
+
+Before the first edit, match the intended change to the plan’s purpose, scope, exclusions and completion criteria. Identify which guarantees must hold and which changes the plan authorizes. Trace only affected consumers and contracts, including existing data when its interpretation may change. If the contract is unsettled, resolve it through the owning requirements or design workflow. Follow “Stop at an invalidated boundary” if the plan can no longer be fulfilled.
+
+Briefly state the basis for proceeding, linking the selected plan and relevant design rule to the expected effect. A sentence in an existing progress update suffices. Reuse current findings and revisit only decisions affected by new information. This adds no approval step or separate report.
 
 When changing durable plan state on completion or stopping, update its existing authoritative plan-local state entry.
 Do not rewrite shared plan lists or ancestor indexes solely to reflect that state change; update them when their own navigation or relationship facts change.
