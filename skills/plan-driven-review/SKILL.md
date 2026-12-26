@@ -27,7 +27,7 @@ Establish five linked views:
 - the validation obligation that demonstrates the owned delta at completion.
 
 Before implementation starts, use the latest state of the relevant base branch.
-For an ongoing or completed attempt, reconstruct the repository state immediately before that attempt began using revision history and planning records. Exclude changes introduced by the attempt from the plan's baseline, even when reviewing both targets together.
+Once implementation has started, reconstruct the repository state immediately before that attempt began using revision history and planning records. Exclude changes introduced by the attempt from the plan's baseline, even when reviewing both targets together.
 If the baseline is uncertain, identify which conclusions depend on missing evidence.
 Treat limitations already present at that baseline as starting conditions.
 Evaluate plan quality by tracing every required delta to a concrete owner, completion criterion, and validation obligation.
