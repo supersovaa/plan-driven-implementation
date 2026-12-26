@@ -1,19 +1,16 @@
 # Implementation Workflow Skills
 
-A lightweight three-skill workflow for planning implementation work, executing one selected plan, and reviewing the result.
-
-Each skill owns one phase.
-Later phases treat established outputs of earlier phases as inputs instead of re-performing the earlier phase.
+Use these three skills to plan implementation work, execute a selected plan, and review plans or implementation results.
 
 ## Skills
 
 - `plan-driven-planning`: turn already-settled requirements and design into small implementation plans and replan invalidated boundaries.
 - `plan-driven-implementation`: execute one already-selected plan, preserve its boundary, record the result, and mark the plan `completed` or `replan-required`.
-- `plan-driven-review`: review the implementation against the plan/result contract in addition to normal code review.
+- `plan-driven-review`: review a plan against settled requirements and design, review implementation against its plan, or do both.
 
-Planning validity belongs to `plan-driven-planning`.
+`plan-driven-planning` defines what a valid plan must contain. `plan-driven-review` applies those criteria even before implementation begins.
+When reviewing both targets, distinguish gaps in the plan from gaps in the implementation.
 `plan-driven-implementation` begins from a selected plan and established execution readiness.
-`plan-driven-review` independently verifies the implementation outcome.
 Required test cases, expected outcomes, and other test-evidence planning decisions belong to `test-evidence-planning`; implementation plans link its settled output before execution readiness.
 
 ## Skill setup
