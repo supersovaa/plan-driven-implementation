@@ -1,11 +1,11 @@
 ---
 name: plan-driven-planning
-description: Use when creating, revising, replacing, or assessing implementation plans kept in a repository.
+description: Use when creating, revising, or replacing implementation plans kept in a repository.
 ---
 
 # Plan-Driven Planning
 
-Use the settled requirements and design as inputs when creating or evaluating a plan. Apply the relevant planning rules to its boundaries, dependencies, and validation obligations.
+Use the settled requirements and design as inputs when creating or revising a plan. Apply the relevant planning rules to its boundaries, dependencies, and validation obligations.
 
 ## 呼び出し経路
 
@@ -82,25 +82,10 @@ A plan should define, in whatever structure fits the repository:
 - what the implementer may decide autonomously;
 - completion criteria, including the validation obligations that must be satisfied for completion and links to required test definitions when already available.
 
+Assign each required change to a plan or stage and specify how its completion will be verified.
 Reference canonical requirements and design instead of copying them into the plan.
 Prescribe files, types, functions, algorithms, or implementation order only when those details are already settled constraints.
 The plan defines what must be established and the boundary of the work; implementation mechanics belong to the implementation phase.
-
-## Review plans through owned deltas
-
-When evaluating an implementation plan before execution, establish five linked views:
-
-- the relevant repository baseline;
-- the target behavior and responsibilities established by settled requirements and design;
-- the implementation delta from that baseline to the target;
-- the plan or stage that owns each part of that delta;
-- the validation obligation that demonstrates the owned delta at completion.
-
-Classify limitations observed in the current repository as baseline facts.
-Evaluate plan quality by tracing every required delta to a concrete owner, completion criterion, and validation obligation.
-A planning finding exists when that trace exposes an ownership, dependency, staging, or validation gap.
-For staged work, evaluate temporary behavior against the stage that owns it and trace deferred full behavior to its planned owner.
-Evaluate validation against the planned completion contract, including planned fixtures or test data when the contract requires them.
 
 ## Link settled test evidence definitions before execution readiness
 
@@ -168,7 +153,7 @@ Treat plan identifiers and sequence numbers as plan attributes, not as the prima
 If one plan is relevant to multiple use cases, it may be referenced from each relevant use-case table.
 Refer to its authoritative plan-local state from every use-case table instead of maintaining mutable status copies.
 
-When creating, revising, replanning, or evaluating implementation plans, identify the authoritative record for each current planning fact.
+When creating, revising, or replacing implementation plans, identify the authoritative record for each current planning fact.
 Update a plan's durable state in its own authoritative record. Update a shared index when navigation, plan membership, dependencies, or concurrency constraints actually change, not solely because an individual plan changes state.
 Treat progress counts, completed-plan lists, wave status, and other current summaries as references to or derived views of those records, instead of independently maintained copies.
 Keep dated decisions, audits, and completed or superseded plans as historical evidence of their own time, distinct from current status.
@@ -212,5 +197,5 @@ Return the current plan to `planned` in the same change.
 When this skill adds, deletes, moves, or renames implementation planning documents, update the relevant `index.md` in the same change.
 Add links when their target documents exist.
 
-This skill owns implementation planning, replanning, and plan-validity review semantics.
-Execution and implementation-outcome review belong to their respective skills.
+This skill owns implementation planning, replanning, and the requirements for a valid plan.
+`plan-driven-review` evaluates plan validity and implementation outcomes. `plan-driven-implementation` executes the selected plan.
