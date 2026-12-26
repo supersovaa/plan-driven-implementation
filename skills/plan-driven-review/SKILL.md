@@ -26,7 +26,10 @@ Establish five linked views:
 - the plan or stage that owns each part of that delta;
 - the validation obligation that demonstrates the owned delta at completion.
 
-Classify limitations observed in the current repository as baseline facts.
+Before implementation starts, use the latest state of the relevant base branch.
+For an ongoing or completed attempt, reconstruct the repository state immediately before that attempt began using revision history and planning records. Exclude changes introduced by the attempt from the plan's baseline, even when reviewing both targets together.
+If the baseline is uncertain, identify which conclusions depend on missing evidence.
+Treat limitations already present at that baseline as starting conditions.
 Evaluate plan quality by tracing every required delta to a concrete owner, completion criterion, and validation obligation.
 A planning finding exists when that trace exposes an ownership, dependency, staging, or validation gap.
 For staged work, evaluate temporary behavior against the stage that owns it and trace deferred full behavior to its planned owner.
@@ -38,7 +41,7 @@ For each finding, identify the affected requirement or planning rule, the gap, i
 
 ## Review implementation outcomes
 
-Use the normal code-review workflow alongside the following checks. Evaluate the attempt against the plan that governed it.
+Use the normal code-review workflow alongside the following checks. Compare the behavior and evidence produced by the attempt with the version of the plan that governed it.
 
 ### Review according to plan state
 
